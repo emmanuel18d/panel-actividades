@@ -1,0 +1,88 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --color-principal: #1d4ed8;
+  --color-texto: #172033;
+  --color-borde: #cbd5e1;
+}
+
+h1 {
+  color: var(--color-principal);
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  color: var(--color-texto);
+  line-height: 1.5;
+  margin: 0;
+  padding: 1.5rem;
+}
+
+.lista {
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.tarjeta {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, .1);
+  padding: 1rem;
+  margin-bottom: .8rem;
+}
+
+@media (min-width: 600px) {
+  .tarjeta {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  max-width: 500px;
+
+}
+
+label {
+    font-weight: 600;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: .7rem;
+    border: 1px solid var(--color-borde);
+    border-radius: 6px;
+    font: inherit;
+    margin-bottom: .8rem;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+form button {
+    align-self: flex-end;
+}
+
+button {
+  background: var(--color-principal);
+  transition: background-color 0.2s;
+  color: white;
+  padding: .6rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+button:hover, button:focus {
+  background: #1e40af;
+
+}         
