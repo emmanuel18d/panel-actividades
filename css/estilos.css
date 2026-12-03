@@ -20,7 +20,7 @@ body {
   padding: 1.5rem;
 }
 
-.lista {
+#lista-tareas {
   padding: 0;
   list-style: none;
   display: grid;
@@ -28,7 +28,7 @@ body {
   gap: 1rem;
 }
 
-.tarjeta {
+.tarea {
   border: 1px solid #cbd5e1;
   border-radius: 8px;
   box-shadow: 0 1px 4px rgba(0, 0, 0, .1);
@@ -37,7 +37,7 @@ body {
 }
 
 @media (min-width: 600px) {
-  .tarjeta {
+  .tarea {
     grid-template-columns: 1fr 1fr;
   }
 }
@@ -86,3 +86,7 @@ button:hover, button:focus {
   background: #1e40af;
 
 }         
+
+.hecha { 
+  text-decoration: line-through; 
+}
